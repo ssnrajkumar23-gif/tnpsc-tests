@@ -1,0 +1,20 @@
+{
+  "total_tests": 1,
+  "total_questions": 61,
+  "subjects": [
+    {
+      "id": "nalla_thamizh",
+      "name": "நல்ல தமிழ் எழுத வேண்டுமா?",
+      "lessons": [
+        {
+          "test_id": "RR NTEV 1",
+          "title": "RR NTEV 1",
+          "questions_count": 61,
+          "duration_mins": 61,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/nalla_thamizh/RR%20NTEV%201.json"
+        }
+      ]
+    }
+  ]
+}
