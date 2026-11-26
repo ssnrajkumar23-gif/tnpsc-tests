@@ -1,6 +1,6 @@
 {
-  "total_tests": 1,
-  "total_questions": 61,
+  "total_tests": 3,
+  "total_questions": 189,
   "subjects": [
     {
       "id": "nalla_thamizh",
@@ -13,6 +13,28 @@
           "duration_mins": 61,
           "is_free": true,
           "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/nalla_thamizh/RR%20NTEV%201.json"
+        }
+      ]
+    },
+    {
+      "id": "aptitude",
+      "name": "கணிதம் / Aptitude",
+      "lessons": [
+        {
+          "test_id": "LCM HCF SCHOOL BOOK",
+          "title": "LCM HCF School Book",
+          "questions_count": 84,
+          "duration_mins": 84,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/LCM%20HCF%20School%20Book.json"
+        },
+        {
+          "test_id": "SIMPLIFICATION SCHOOL BOOK",
+          "title": "Simplification School Book",
+          "questions_count": 44,
+          "duration_mins": 44,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/Simplification%20School%20Book.json"
         }
       ]
     }
