@@ -1,6 +1,6 @@
 {
-  "total_tests": 76,
-  "total_questions": 1460,
+  "total_tests": 77,
+  "total_questions": 1660,
   "subjects": [
     {
       "id": "nalla_thamizh",
@@ -625,6 +625,20 @@
           "duration_mins": 20,
           "is_free": true,
           "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%B5%E0%AF%86%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%A9%E0%AF%87%20%E0%AE%B5%E0%AF%86%E0%AE%B3%E0%AE%BF%E0%AE%AF%E0%AF%87%E0%AE%B1%E0%AF%81%20%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%281942%20%E0%AE%86%E0%AE%95%E0%AE%B8%E0%AF%8D%E0%AE%9F%E0%AF%8D%20%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%29_blogger.json"
+        }
+      ]
+    },
+    {
+      "id": "04April2026",
+      "name": "Today Free Test",
+      "lessons": [
+        {
+          "test_id": "04 APRIL 2026",
+          "title": "04 APRIL 2026",
+          "questions_count": 200,
+          "duration_mins": 200,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/04April2026/04%20APRIL%202026.json"
         }
       ]
     }
