@@ -1,6 +1,6 @@
 {
-  "total_tests": 3,
-  "total_questions": 189,
+  "total_tests": 76,
+  "total_questions": 1460,
   "subjects": [
     {
       "id": "nalla_thamizh",
@@ -29,12 +29,602 @@
           "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/LCM%20HCF%20School%20Book.json"
         },
         {
+          "test_id": "MENSURATION SCHOOL BOOK",
+          "title": "Mensuration School Book",
+          "questions_count": 40,
+          "duration_mins": 40,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/Mensuration%20School%20Book.json"
+        },
+        {
+          "test_id": "PERCENTAGE SCHOOL BOOK",
+          "title": "Percentage School Book",
+          "questions_count": 38,
+          "duration_mins": 38,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/Percentage%20School%20Book.json"
+        },
+        {
+          "test_id": "PROFIT LOSS SCHOOL BOOK",
+          "title": "Profit Loss School Book",
+          "questions_count": 39,
+          "duration_mins": 39,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/Profit%20Loss%20School%20Book.json"
+        },
+        {
+          "test_id": "RATIO & PROPORTION SCHOOL BOOK",
+          "title": "Ratio & Proportion School Book",
+          "questions_count": 38,
+          "duration_mins": 38,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/Ratio%20%26%20Proportion%20School%20Book.json"
+        },
+        {
+          "test_id": "SI&CI SCHOOL BOOK",
+          "title": "SI&CI School Book",
+          "questions_count": 30,
+          "duration_mins": 30,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/SI%26CI%20School%20Book.json"
+        },
+        {
           "test_id": "SIMPLIFICATION SCHOOL BOOK",
           "title": "Simplification School Book",
           "questions_count": 44,
           "duration_mins": 44,
           "is_free": true,
           "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/aptitude/Simplification%20School%20Book.json"
+        }
+      ]
+    },
+    {
+      "id": "pyq",
+      "name": "PYQ Decoded",
+      "lessons": [
+        {
+          "test_id": "1670 & 1800 - பொதுத்துறை & தலைமைச் செயலாளர் பதவி (STUDY BLUEPRINT) BLOGGER",
+          "title": "1670 & 1800 - பொதுத்துறை & தலைமைச் செயலாளர் பதவி (Study Blueprint) blogger",
+          "questions_count": 22,
+          "duration_mins": 22,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1670%20%26%201800%20-%20%E0%AE%AA%E0%AF%8A%E0%AE%A4%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B1%E0%AF%88%20%26%20%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%AE%E0%AF%88%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AE%B2%E0%AE%BE%E0%AE%B3%E0%AE%B0%E0%AF%8D%20%E0%AE%AA%E0%AE%A4%E0%AE%B5%E0%AE%BF%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1782, 1784, 1792 — சல்பாய், மங்களூர், ஸ்ரீரங்கப்பட்டினம் உடன்படிக்கைகள் BLOGGER",
+          "title": "1782, 1784, 1792 — சல்பாய், மங்களூர், ஸ்ரீரங்கப்பட்டினம் உடன்படிக்கைகள் blogger",
+          "questions_count": 25,
+          "duration_mins": 25,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1782%2C%201784%2C%201792%20%E2%80%94%20%E0%AE%9A%E0%AE%B2%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%AF%E0%AF%8D%2C%20%E0%AE%AE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%82%E0%AE%B0%E0%AF%8D%2C%20%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%A9%E0%AE%AE%E0%AF%8D%20%E0%AE%89%E0%AE%9F%E0%AE%A9%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1790 (ஏப்ரல்) — திப்பு சுல்தான் திருவிதாங்கூர் மீது தாக்குதல் BLOGGER",
+          "title": "1790 (ஏப்ரல்) — திப்பு சுல்தான் திருவிதாங்கூர் மீது தாக்குதல் blogger",
+          "questions_count": 12,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1790%20%28%E0%AE%8F%E0%AE%AA%E0%AF%8D%E0%AE%B0%E0%AE%B2%E0%AF%8D%29%20%E2%80%94%20%E0%AE%A4%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%20%E0%AE%9A%E0%AF%81%E0%AE%B2%E0%AF%8D%E0%AE%A4%E0%AE%BE%E0%AE%A9%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BF%E0%AE%A4%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%82%E0%AE%B0%E0%AF%8D%20%E0%AE%AE%E0%AF%80%E0%AE%A4%E0%AF%81%20%E0%AE%A4%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1852 சென்னை வாசிகள் சங்கம் (MADRAS NATIVE ASSOCIATION - MNA)   கஜுலு லட்சுமி நரசு செட்டி BLOGGER",
+          "title": "1852 சென்னை வாசிகள் சங்கம் (Madras Native Association - MNA)   கஜுலு லட்சுமி நரசு செட்டி blogger",
+          "questions_count": 16,
+          "duration_mins": 16,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1852%20%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88%20%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%9A%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28Madras%20Native%20Association%20-%20MNA%29%20_%20%E0%AE%95%E0%AE%9C%E0%AF%81%E0%AE%B2%E0%AF%81%20%E0%AE%B2%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AF%81%E0%AE%AE%E0%AE%BF%20%E0%AE%A8%E0%AE%B0%E0%AE%9A%E0%AF%81%20%E0%AE%9A%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF_blogger.json"
+        },
+        {
+          "test_id": "1856 இந்து விதவைகள் மறுமணச் சட்டம் (ACT XV)   ஈஸ்வர சந்திர வித்யாசாகர் பங்களிப்பு BLOGGER",
+          "title": "1856 இந்து விதவைகள் மறுமணச் சட்டம் (Act XV)   ஈஸ்வர சந்திர வித்யாசாகர் பங்களிப்பு blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1856%20%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81%20%E0%AE%B5%E0%AE%BF%E0%AE%A4%E0%AE%B5%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%AE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AE%A3%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28Act%20XV%29%20_%20%E0%AE%88%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0%20%E0%AE%9A%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%20%E0%AE%B5%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%AF%E0%AE%BE%E0%AE%9A%E0%AE%BE%E0%AE%95%E0%AE%B0%E0%AF%8D%20%E0%AE%AA%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81_blogger.json"
+        },
+        {
+          "test_id": "1865, 1867, 1874 — வள்ளலார் (இராமலிங்க அடிகள்) & சன்மார்க்க அமைப்புகள் BLOGGER",
+          "title": "1865, 1867, 1874 — வள்ளலார் (இராமலிங்க அடிகள்) & சன்மார்க்க அமைப்புகள் blogger",
+          "questions_count": 15,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1865%2C%201867%2C%201874%20%E2%80%94%20%E0%AE%B5%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%B2%E0%AE%BE%E0%AE%B0%E0%AF%8D%20%28%E0%AE%87%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AE%B2%E0%AE%BF%E0%AE%99%E0%AF%8D%E0%AE%95%20%E0%AE%85%E0%AE%9F%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%8D%29%20%26%20%E0%AE%9A%E0%AE%A9%E0%AF%8D%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8D%E0%AE%95%20%E0%AE%85%E0%AE%AE%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1878 'தி இந்து' (THE HINDU) நாளிதழ் தொடக்கம்   ஜி. சுப்பிரமணிய ஐயர் BLOGGER",
+          "title": "1878 'தி இந்து' (The Hindu) நாளிதழ் தொடக்கம்   ஜி. சுப்பிரமணிய ஐயர் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1878%20%27%E0%AE%A4%E0%AE%BF%20%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81%27%20%28The%20Hindu%29%20%E0%AE%A8%E0%AE%BE%E0%AE%B3%E0%AE%BF%E0%AE%A4%E0%AE%B4%E0%AF%8D%20%E0%AE%A4%E0%AF%8A%E0%AE%9F%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20_%20%E0%AE%9C%E0%AE%BF.%20%E0%AE%9A%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AE%A3%E0%AE%BF%E0%AE%AF%20%E0%AE%90%E0%AE%AF%E0%AE%B0%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1884 மெட்ராஸ் மகாஜன சபா - விரிவான பாடக் குறிப்புகள் BLOGGER",
+          "title": "1884 மெட்ராஸ் மகாஜன சபா - விரிவான பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1884%20%E0%AE%AE%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%B0%E0%AE%BE%E0%AE%B8%E0%AF%8D%20%E0%AE%AE%E0%AE%95%E0%AE%BE%E0%AE%9C%E0%AE%A9%20%E0%AE%9A%E0%AE%AA%E0%AE%BE%20-%20%E0%AE%B5%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%A9%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1892 சென்னை திராவிடர் கழகம் & பஞ்சமர் பள்ளிகள் - விரிவான பாடக் குறிப்புகள் BLOGGER",
+          "title": "1892 சென்னை திராவிடர் கழகம் & பஞ்சமர் பள்ளிகள் - விரிவான பாடக் குறிப்புகள் blogger",
+          "questions_count": 15,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1892%20%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%95%E0%AE%B4%E0%AE%95%E0%AE%AE%E0%AF%8D%20%26%20%E0%AE%AA%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%AE%E0%AE%B0%E0%AF%8D%20%E0%AE%AA%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%8D%20-%20%E0%AE%B5%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%A9%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1916 பிராமணர் அல்லாதோர் கொள்கை அறிக்கை - விரிவான பாடக் குறிப்புகள் BLOGGER",
+          "title": "1916 பிராமணர் அல்லாதோர் கொள்கை அறிக்கை - விரிவான பாடக் குறிப்புகள் blogger",
+          "questions_count": 14,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1916%20%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AE%A3%E0%AE%B0%E0%AF%8D%20%E0%AE%85%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BE%E0%AE%A4%E0%AF%8B%E0%AE%B0%E0%AF%8D%20%E0%AE%95%E0%AF%8A%E0%AE%B3%E0%AF%8D%E0%AE%95%E0%AF%88%20%E0%AE%85%E0%AE%B1%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88%20-%20%E0%AE%B5%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%A9%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1916–1917 தென்னிந்திய நல உரிமைச் சங்கம் (நீதிக்கட்சி) தோற்றம் - பாடக் குறிப்புகள் BLOGGER",
+          "title": "1916–1917 தென்னிந்திய நல உரிமைச் சங்கம் (நீதிக்கட்சி) தோற்றம் - பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1916%E2%80%931917%20%E0%AE%A4%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AE%BF%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%20%E0%AE%A8%E0%AE%B2%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%29%20%E0%AE%A4%E0%AF%8B%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%20-%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1921 முதல் வகுப்புவாரி பிரதிநிதித்துவ ஆணை (COMMUNAL G.O.) - பாடக் குறிப்புகள் BLOGGER",
+          "title": "1921 முதல் வகுப்புவாரி பிரதிநிதித்துவ ஆணை (Communal G.O.) - பாடக் குறிப்புகள் blogger",
+          "questions_count": 13,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1921%20%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D%20%E0%AE%B5%E0%AE%95%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%B0%E0%AE%BF%20%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%A4%E0%AE%BF%E0%AE%A8%E0%AE%BF%E0%AE%A4%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B5%20%E0%AE%86%E0%AE%A3%E0%AF%88%20%28Communal%20G.O.%29%20-%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1924 பணியாளர் தேர்வு வாரியம் (STAFF SELECTION BOARD) உருவாக்கம் - பாடக் குறிப்புகள் BLOGGER",
+          "title": "1924 பணியாளர் தேர்வு வாரியம் (Staff Selection Board) உருவாக்கம் - பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1924%20%E0%AE%AA%E0%AE%A3%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B3%E0%AE%B0%E0%AF%8D%20%E0%AE%A4%E0%AF%87%E0%AE%B0%E0%AF%8D%E0%AE%B5%E0%AF%81%20%E0%AE%B5%E0%AE%BE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D%20%28Staff%20Selection%20Board%29%20%E0%AE%89%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20-%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1924 வைக்கம் சத்தியாகிரகம் - தந்தை பெரியார் 'வைக்கம் வீரர்' பாடக் குறிப்புகள் BLOGGER",
+          "title": "1924 வைக்கம் சத்தியாகிரகம் - தந்தை பெரியார் 'வைக்கம் வீரர்' பாடக் குறிப்புகள் blogger",
+          "questions_count": 19,
+          "duration_mins": 19,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1924%20%E0%AE%B5%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%E0%AE%9A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%95%E0%AE%AE%E0%AF%8D%20-%20%E0%AE%A4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%88%20%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D%20%27%E0%AE%B5%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%E0%AE%B5%E0%AF%80%E0%AE%B0%E0%AE%B0%E0%AF%8D%27%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1925 'குடியரசு' வார இதழ் தொடக்கம் - பெரியாரின் அதிகாரப்பூர்வ இதழ் பாடக் குறிப்புகள் BLOGGER",
+          "title": "1925 'குடியரசு' வார இதழ் தொடக்கம் - பெரியாரின் அதிகாரப்பூர்வ இதழ் பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1925%20%27%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AE%BF%E0%AE%AF%E0%AE%B0%E0%AE%9A%E0%AF%81%27%20%E0%AE%B5%E0%AE%BE%E0%AE%B0%20%E0%AE%87%E0%AE%A4%E0%AE%B4%E0%AF%8D%20%E0%AE%A4%E0%AF%8A%E0%AE%9F%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20-%20%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8D%20%E0%AE%85%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%82%E0%AE%B0%E0%AF%8D%E0%AE%B5%20%E0%AE%87%E0%AE%A4%E0%AE%B4%E0%AF%8D%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1925 பெரியார் காங்கிரஸிலிருந்து விலகுதல் & சுயமரியாதை இயக்கம் தோற்றம் - பாடக் குறிப்புகள் BLOGGER",
+          "title": "1925 பெரியார் காங்கிரஸிலிருந்து விலகுதல் & சுயமரியாதை இயக்கம் தோற்றம் - பாடக் குறிப்புகள் blogger",
+          "questions_count": 12,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1925%20%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D%20%E0%AE%95%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%B8%E0%AE%BF%E0%AE%B2%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81%20%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D%20%26%20%E0%AE%9A%E0%AF%81%E0%AE%AF%E0%AE%AE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%A4%E0%AF%88%20%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AF%8B%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%20-%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1926 டாக்டர் சுப்பராயன் சுயேச்சை அமைச்சரவை - பாடக் குறிப்புகள் BLOGGER",
+          "title": "1926 டாக்டர் சுப்பராயன் சுயேச்சை அமைச்சரவை - பாடக் குறிப்புகள் blogger",
+          "questions_count": 15,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1926%20%E0%AE%9F%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%9A%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AE%BE%E0%AE%AF%E0%AE%A9%E0%AF%8D%20%E0%AE%9A%E0%AF%81%E0%AE%AF%E0%AF%87%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AF%88%20%E0%AE%85%E0%AE%AE%E0%AF%88%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B0%E0%AE%B5%E0%AF%88%20-%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1927 நீல் சிலை சத்தியாகிரகம் (சென்னை) - எஸ்.என். சோமயாஜுலு தலைமை பாடக் குறிப்புகள் BLOGGER",
+          "title": "1927 நீல் சிலை சத்தியாகிரகம் (சென்னை) - எஸ்.என். சோமயாஜுலு தலைமை பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1927%20%E0%AE%A8%E0%AF%80%E0%AE%B2%E0%AF%8D%20%E0%AE%9A%E0%AE%BF%E0%AE%B2%E0%AF%88%20%E0%AE%9A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88%29%20-%20%E0%AE%8E%E0%AE%B8%E0%AF%8D.%E0%AE%8E%E0%AE%A9%E0%AF%8D.%20%E0%AE%9A%E0%AF%8B%E0%AE%AE%E0%AE%AF%E0%AE%BE%E0%AE%9C%E0%AF%81%E0%AE%B2%E0%AF%81%20%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%AE%E0%AF%88%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1929 முதல் சுயமரியாதை மாநாடு (செங்கல்பட்டு) - சௌந்தரபாண்டியன் தலைமை பாடக் குறிப்புகள் BLOGGER",
+          "title": "1929 முதல் சுயமரியாதை மாநாடு (செங்கல்பட்டு) - சௌந்தரபாண்டியன் தலைமை பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1929%20%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D%20%E0%AE%9A%E0%AF%81%E0%AE%AF%E0%AE%AE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%A4%E0%AF%88%20%E0%AE%AE%E0%AE%BE%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%28%E0%AE%9A%E0%AF%86%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%29%20-%20%E0%AE%9A%E0%AF%8C%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AE%AA%E0%AE%BE%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%AF%E0%AE%A9%E0%AF%8D%20%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%AE%E0%AF%88%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1937 சென்னை மாகாண சட்டமன்றத் தேர்தல் - நீதிக்கட்சி தோல்வி & ராஜாஜி வெற்றி பாடக் குறிப்புகள் BLOGGER",
+          "title": "1937 சென்னை மாகாண சட்டமன்றத் தேர்தல் - நீதிக்கட்சி தோல்வி & ராஜாஜி வெற்றி பாடக் குறிப்புகள் blogger",
+          "questions_count": 15,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1937%20%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88%20%E0%AE%AE%E0%AE%BE%E0%AE%95%E0%AE%BE%E0%AE%A3%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AF%87%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AE%B2%E0%AF%8D%20-%20%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%20%E0%AE%A4%E0%AF%8B%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%20%26%20%E0%AE%B0%E0%AE%BE%E0%AE%9C%E0%AE%BE%E0%AE%9C%E0%AE%BF%20%E0%AE%B5%E0%AF%86%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%BF%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1937–1939 இந்தி எதிர்ப்புப் போராட்டம் - தாளமுத்து, நடராஜன் தியாகம் பாடக் குறிப்புகள் BLOGGER",
+          "title": "1937–1939 இந்தி எதிர்ப்புப் போராட்டம் - தாளமுத்து, நடராஜன் தியாகம் பாடக் குறிப்புகள் blogger",
+          "questions_count": 12,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1937%E2%80%931939%20%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%20%E0%AE%8E%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%8D%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%AA%E0%AF%8D%20%E0%AE%AA%E0%AF%8B%E0%AE%B0%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20-%20%E0%AE%A4%E0%AE%BE%E0%AE%B3%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%2C%20%E0%AE%A8%E0%AE%9F%E0%AE%B0%E0%AE%BE%E0%AE%9C%E0%AE%A9%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1944 திராவிடர் கழகம் (DK) பெயர் மாற்றம் (சேலம் மாநாடு) - பாடக் குறிப்புகள் BLOGGER",
+          "title": "1944 திராவிடர் கழகம் (DK) பெயர் மாற்றம் (சேலம் மாநாடு) - பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1944%20%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%95%E0%AE%B4%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28DK%29%20%E0%AE%AA%E0%AF%86%E0%AE%AF%E0%AE%B0%E0%AF%8D%20%E0%AE%AE%E0%AE%BE%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%20%28%E0%AE%9A%E0%AF%87%E0%AE%B2%E0%AE%AE%E0%AF%8D%20%E0%AE%AE%E0%AE%BE%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%29%20-%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1947 தேவதாசி முறை ஒழிப்புச் சட்டம் - டாக்டர் முத்துலட்சுமி ரெட்டி & ஓமந்தூரார் அரசு பாடக் குறிப்புகள் BLOGGER",
+          "title": "1947 தேவதாசி முறை ஒழிப்புச் சட்டம் - டாக்டர் முத்துலட்சுமி ரெட்டி & ஓமந்தூரார் அரசு பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1947%20%E0%AE%A4%E0%AF%87%E0%AE%B5%E0%AE%A4%E0%AE%BE%E0%AE%9A%E0%AE%BF%20%E0%AE%AE%E0%AF%81%E0%AE%B1%E0%AF%88%20%E0%AE%92%E0%AE%B4%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20-%20%E0%AE%9F%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D%20%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B2%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AF%81%E0%AE%AE%E0%AE%BF%20%E0%AE%B0%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%20%26%20%E0%AE%93%E0%AE%AE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AE%BE%E0%AE%B0%E0%AF%8D%20%E0%AE%85%E0%AE%B0%E0%AE%9A%E0%AF%81%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1949 - தமிழ்நாடு தொழில் முதலீட்டுக் கழகம் (TIIC) (STUDY BLUEPRINT) BLOGGER",
+          "title": "1949 - தமிழ்நாடு தொழில் முதலீட்டுக் கழகம் (TIIC) (Study Blueprint) blogger",
+          "questions_count": 18,
+          "duration_mins": 18,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1949%20-%20%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%A4%E0%AF%8A%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%80%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%B4%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28TIIC%29%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1961 - சென்னை நிலச் சீர்திருத்தச் சட்டம் (STUDY BLUEPRINT) BLOGGER",
+          "title": "1961 - சென்னை நிலச் சீர்திருத்தச் சட்டம் (Study Blueprint) blogger",
+          "questions_count": 29,
+          "duration_mins": 29,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1961%20-%20%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88%20%E0%AE%A8%E0%AE%BF%E0%AE%B2%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AF%80%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1967–1968 பேரறிஞர் அண்ணா ஆட்சி சீர்திருத்தங்கள் - பாடக் குறிப்புகள் BLOGGER",
+          "title": "1967–1968 பேரறிஞர் அண்ணா ஆட்சி சீர்திருத்தங்கள் - பாடக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1967%E2%80%931968%20%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%B1%E0%AE%BF%E0%AE%9E%E0%AE%B0%E0%AF%8D%20%E0%AE%85%E0%AE%A3%E0%AF%8D%E0%AE%A3%E0%AE%BE%20%E0%AE%86%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%20%E0%AE%9A%E0%AF%80%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20-%20%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "1986 - நுகர்வோர் பாதுகாப்புச் சட்டம் & தமிழ்நாடு நுகர்வோர் உரிமைகள் (STUDY BLUEPRINT) BLOGGER",
+          "title": "1986 - நுகர்வோர் பாதுகாப்புச் சட்டம் & தமிழ்நாடு நுகர்வோர் உரிமைகள் (Study Blueprint) blogger",
+          "questions_count": 22,
+          "duration_mins": 22,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1986%20-%20%E0%AE%A8%E0%AF%81%E0%AE%95%E0%AE%B0%E0%AF%8D%E0%AE%B5%E0%AF%8B%E0%AE%B0%E0%AF%8D%20%E0%AE%AA%E0%AE%BE%E0%AE%A4%E0%AF%81%E0%AE%95%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%26%20%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%A8%E0%AF%81%E0%AE%95%E0%AE%B0%E0%AF%8D%E0%AE%B5%E0%AF%8B%E0%AE%B0%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1989 - வன்கொடுமை தடுப்புச் சட்டம் (SC ST POA ACT) (STUDY BLUEPRINT) BLOGGER",
+          "title": "1989 - வன்கொடுமை தடுப்புச் சட்டம் (SC ST PoA Act) (Study Blueprint) blogger",
+          "questions_count": 19,
+          "duration_mins": 19,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1989%20-%20%E0%AE%B5%E0%AE%A9%E0%AF%8D%E0%AE%95%E0%AF%8A%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%88%20%E0%AE%A4%E0%AE%9F%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28SC_ST%20PoA%20Act%29%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1992 - முதலமைச்சரின் பெண் குழந்தைகள் பாதுகாப்புத் திட்டம் (STUDY BLUEPRINT) BLOGGER",
+          "title": "1992 - முதலமைச்சரின் பெண் குழந்தைகள் பாதுகாப்புத் திட்டம் (Study Blueprint) blogger",
+          "questions_count": 8,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1992%20-%20%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AE%AE%E0%AF%88%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8D%20%E0%AE%AA%E0%AF%86%E0%AE%A3%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%AA%E0%AE%BE%E0%AE%A4%E0%AF%81%E0%AE%95%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1994 - தமிழ்நாடு பஞ்சாயத்து ராஜ் சட்டம் & பெண்கள் இடஒதுக்கீடு (STUDY BLUEPRINT) BLOGGER",
+          "title": "1994 - தமிழ்நாடு பஞ்சாயத்து ராஜ் சட்டம் & பெண்கள் இடஒதுக்கீடு (Study Blueprint) blogger",
+          "questions_count": 19,
+          "duration_mins": 19,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1994%20-%20%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%AA%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BE%E0%AE%AF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%20%E0%AE%B0%E0%AE%BE%E0%AE%9C%E0%AF%8D%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%26%20%E0%AE%AA%E0%AF%86%E0%AE%A3%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%87%E0%AE%9F%E0%AE%92%E0%AE%A4%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%80%E0%AE%9F%E0%AF%81%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1996 - தமிழ்நாடு மாநில மனித உரிமை ஆணையம் (TNSHRC) (STUDY BLUEPRINT) BLOGGER",
+          "title": "1996 - தமிழ்நாடு மாநில மனித உரிமை ஆணையம் (TNSHRC) (Study Blueprint) blogger",
+          "questions_count": 22,
+          "duration_mins": 22,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1996%20-%20%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%AE%E0%AE%BE%E0%AE%A8%E0%AE%BF%E0%AE%B2%20%E0%AE%AE%E0%AE%A9%E0%AE%BF%E0%AE%A4%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%20%E0%AE%86%E0%AE%A3%E0%AF%88%E0%AE%AF%E0%AE%AE%E0%AF%8D%20%28TNSHRC%29%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1998 - பெண்களைக் கேலி செய்தல் தடைச் சட்டம் (STUDY BLUEPRINT) BLOGGER",
+          "title": "1998 - பெண்களைக் கேலி செய்தல் தடைச் சட்டம் (Study Blueprint) blogger",
+          "questions_count": 14,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1998%20-%20%E0%AE%AA%E0%AF%86%E0%AE%A3%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%88%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%87%E0%AE%B2%E0%AE%BF%20%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%A4%E0%AE%B2%E0%AF%8D%20%E0%AE%A4%E0%AE%9F%E0%AF%88%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "1999 - மாற்றுத்திறனாளிகள் நலனுக்கான மாநில ஆணையர் பதவி உருவாக்கம் (STUDY BLUEPRINT) BLOGGER",
+          "title": "1999 - மாற்றுத்திறனாளிகள் நலனுக்கான மாநில ஆணையர் பதவி உருவாக்கம் (Study Blueprint) blogger",
+          "questions_count": 16,
+          "duration_mins": 16,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/1999%20-%20%E0%AE%AE%E0%AE%BE%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B1%E0%AE%A9%E0%AE%BE%E0%AE%B3%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%A8%E0%AE%B2%E0%AE%A9%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A9%20%E0%AE%AE%E0%AE%BE%E0%AE%A8%E0%AE%BF%E0%AE%B2%20%E0%AE%86%E0%AE%A3%E0%AF%88%E0%AE%AF%E0%AE%B0%E0%AF%8D%20%E0%AE%AA%E0%AE%A4%E0%AE%B5%E0%AE%BF%20%E0%AE%89%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "2001 - SSA & தேசிய பெண் குழந்தைகள் கல்வித் திட்டங்கள் (STUDY BLUEPRINT) BLOGGER",
+          "title": "2001 - SSA & தேசிய பெண் குழந்தைகள் கல்வித் திட்டங்கள் (Study Blueprint) blogger",
+          "questions_count": 18,
+          "duration_mins": 18,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/2001%20-%20SSA%20%26%20%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AE%BF%E0%AE%AF%20%E0%AE%AA%E0%AF%86%E0%AE%A3%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "2009 - இலவசக் கட்டாயக் கல்வி உரிமைச் சட்டம் (RTE ACT) (STUDY BLUEPRINT) BLOGGER",
+          "title": "2009 - இலவசக் கட்டாயக் கல்வி உரிமைச் சட்டம் (RTE Act) (Study Blueprint) blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/2009%20-%20%E0%AE%87%E0%AE%B2%E0%AE%B5%E0%AE%9A%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BE%E0%AE%AF%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28RTE%20Act%29%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "2011 - தமிழ்நாடு கிராம வாழ்விட மேம்பாட்டுத் திட்டம் (THAI SCHEME) (STUDY BLUEPRINT) BLOGGER",
+          "title": "2011 - தமிழ்நாடு கிராம வாழ்விட மேம்பாட்டுத் திட்டம் (THAI Scheme) (Study Blueprint) blogger",
+          "questions_count": 13,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/2011%20-%20%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AE%20%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%9F%20%E0%AE%AE%E0%AF%87%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28THAI%20Scheme%29%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "2021 - இல்லம் தேடிக் கல்வித் திட்டம் (STUDY BLUEPRINT) BLOGGER",
+          "title": "2021 - இல்லம் தேடிக் கல்வித் திட்டம் (Study Blueprint) blogger",
+          "questions_count": 11,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/2021%20-%20%E0%AE%87%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AF%87%E0%AE%9F%E0%AE%BF%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "2021-2022 - காலை உணவுத் திட்டம் & நம்மைக் காக்கும் 48 (STUDY BLUEPRINT) BLOGGER",
+          "title": "2021-2022 - காலை உணவுத் திட்டம் & நம்மைக் காக்கும் 48 (Study Blueprint) blogger",
+          "questions_count": 17,
+          "duration_mins": 17,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/2021-2022%20-%20%E0%AE%95%E0%AE%BE%E0%AE%B2%E0%AF%88%20%E0%AE%89%E0%AE%A3%E0%AE%B5%E0%AF%81%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%26%20%E0%AE%A8%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AF%88%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%2048%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "2022 - நான் முதல்வன் & புதுமைப் பெண் திட்டங்கள் (STUDY BLUEPRINT) BLOGGER",
+          "title": "2022 - நான் முதல்வன் & புதுமைப் பெண் திட்டங்கள் (Study Blueprint) blogger",
+          "questions_count": 16,
+          "duration_mins": 16,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/2022%20-%20%E0%AE%A8%E0%AE%BE%E0%AE%A9%E0%AF%8D%20%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%A9%E0%AF%8D%20%26%20%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%81%E0%AE%AE%E0%AF%88%E0%AE%AA%E0%AF%8D%20%E0%AE%AA%E0%AF%86%E0%AE%A3%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "2023 - கலைஞர் மகளிர் உரிமைத் திட்டம் (STUDY BLUEPRINT) BLOGGER",
+          "title": "2023 - கலைஞர் மகளிர் உரிமைத் திட்டம் (Study Blueprint) blogger",
+          "questions_count": 18,
+          "duration_mins": 18,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/2023%20-%20%E0%AE%95%E0%AE%B2%E0%AF%88%E0%AE%9E%E0%AE%B0%E0%AF%8D%20%E0%AE%AE%E0%AE%95%E0%AE%B3%E0%AE%BF%E0%AE%B0%E0%AF%8D%20%E0%AE%89%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%88%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "2024 - TN-SHORE நெய்தல் மீட்சி இயக்கம் (STUDY BLUEPRINT) BLOGGER",
+          "title": "2024 - TN-SHORE நெய்தல் மீட்சி இயக்கம் (Study Blueprint) blogger",
+          "questions_count": 18,
+          "duration_mins": 18,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/2024%20-%20TN-SHORE%20%E0%AE%A8%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%A4%E0%AE%B2%E0%AF%8D%20%E0%AE%AE%E0%AF%80%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%20%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "3-வது இந்திய தேசிய காங்கிரஸ் மாநாடு (சென்னை, ஆயிரம் விளக்கு) BLOGGER",
+          "title": "3-வது இந்திய தேசிய காங்கிரஸ் மாநாடு (சென்னை, ஆயிரம் விளக்கு) blogger",
+          "questions_count": 13,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/3-%E0%AE%B5%E0%AE%A4%E0%AF%81%20%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%20%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AE%BF%E0%AE%AF%20%E0%AE%95%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%B8%E0%AF%8D%20%E0%AE%AE%E0%AE%BE%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%28%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88%2C%20%E0%AE%86%E0%AE%AF%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D%20%E0%AE%B5%E0%AE%BF%E0%AE%B3%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%29_blogger.json"
+        },
+        {
+          "test_id": "ஆரிய சமாஜம் தோற்றம் (சுவாமி தயானந்த சரஸ்வதி) BLOGGER",
+          "title": "ஆரிய சமாஜம் தோற்றம் (சுவாமி தயானந்த சரஸ்வதி) blogger",
+          "questions_count": 14,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%86%E0%AE%B0%E0%AE%BF%E0%AE%AF%20%E0%AE%9A%E0%AE%AE%E0%AE%BE%E0%AE%9C%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AF%8B%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%20%28%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF%20%E0%AE%A4%E0%AE%AF%E0%AE%BE%E0%AE%A9%E0%AE%A8%E0%AF%8D%E0%AE%A4%20%E0%AE%9A%E0%AE%B0%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%A4%E0%AE%BF%29_blogger.json"
+        },
+        {
+          "test_id": "இந்திய தேசிய இராணுவம் (INA) உருவாக்கம் BLOGGER",
+          "title": "இந்திய தேசிய இராணுவம் (INA) உருவாக்கம் blogger",
+          "questions_count": 25,
+          "duration_mins": 25,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%20%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AE%BF%E0%AE%AF%20%E0%AE%87%E0%AE%B0%E0%AE%BE%E0%AE%A3%E0%AF%81%E0%AE%B5%E0%AE%AE%E0%AF%8D%20%28INA%29%20%E0%AE%89%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "இந்திய தேசிய காங்கிரஸ் (INC) தோற்றம் - 1885 BLOGGER",
+          "title": "இந்திய தேசிய காங்கிரஸ் (INC) தோற்றம் - 1885 blogger",
+          "questions_count": 24,
+          "duration_mins": 24,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%20%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AE%BF%E0%AE%AF%20%E0%AE%95%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%B8%E0%AF%8D%20%28INC%29%20%E0%AE%A4%E0%AF%8B%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%20-%201885_blogger.json"
+        },
+        {
+          "test_id": "இராமகிருஷ்ணா இயக்கம்   மிஷன் (சுவாமி விவேகானந்தர்) BLOGGER",
+          "title": "இராமகிருஷ்ணா இயக்கம்   மிஷன் (சுவாமி விவேகானந்தர்) blogger",
+          "questions_count": 20,
+          "duration_mins": 20,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%87%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B7%E0%AF%8D%E0%AE%A3%E0%AE%BE%20%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20_%20%E0%AE%AE%E0%AE%BF%E0%AE%B7%E0%AE%A9%E0%AF%8D%20%28%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF%20%E0%AE%B5%E0%AE%BF%E0%AE%B5%E0%AF%87%E0%AE%95%E0%AE%BE%E0%AE%A9%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D%29_blogger.json"
+        },
+        {
+          "test_id": "உப்புச் சத்தியாகிரகம்   சட்ட மறுப்பு இயக்கம் (1930 – 1934) BLOGGER",
+          "title": "உப்புச் சத்தியாகிரகம்   சட்ட மறுப்பு இயக்கம் (1930 – 1934) blogger",
+          "questions_count": 20,
+          "duration_mins": 20,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%89%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%95%E0%AE%AE%E0%AF%8D%20_%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%20%E0%AE%AE%E0%AE%B1%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%20%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%281930%20%E2%80%93%201934%29_blogger.json"
+        },
+        {
+          "test_id": "ஐ.என்.ஏ. மீதான செங்கோட்டை விசாரணை (INA TRIALS - 1945–1946) BLOGGER",
+          "title": "ஐ.என்.ஏ. மீதான செங்கோட்டை விசாரணை (INA Trials - 1945–1946) blogger",
+          "questions_count": 20,
+          "duration_mins": 20,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%90.%E0%AE%8E%E0%AE%A9%E0%AF%8D.%E0%AE%8F.%20%E0%AE%AE%E0%AF%80%E0%AE%A4%E0%AE%BE%E0%AE%A9%20%E0%AE%9A%E0%AF%86%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%9A%E0%AE%BE%E0%AE%B0%E0%AE%A3%E0%AF%88%20%28INA%20Trials%20-%201945%E2%80%931946%29_blogger.json"
+        },
+        {
+          "test_id": "ஒத்துழையாமை இயக்கம் தொடக்கம் (1920) BLOGGER",
+          "title": "ஒத்துழையாமை இயக்கம் தொடக்கம் (1920) blogger",
+          "questions_count": 23,
+          "duration_mins": 23,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%92%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B4%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%AE%E0%AF%88%20%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AF%8A%E0%AE%9F%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%281920%29_blogger.json"
+        },
+        {
+          "test_id": "காந்தி - இர்வின் ஒப்பந்தம் (1931 மார்ச் 5) BLOGGER",
+          "title": "காந்தி - இர்வின் ஒப்பந்தம் (1931 மார்ச் 5) blogger",
+          "questions_count": 18,
+          "duration_mins": 18,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%95%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%20-%20%E0%AE%87%E0%AE%B0%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%A9%E0%AF%8D%20%E0%AE%92%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AF%8D%20%281931%20%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%8D%205%29_blogger.json"
+        },
+        {
+          "test_id": "சம்பாரண், அகமதாபாத் ஆலை வேலைநிறுத்தம், கேதா சத்தியாகிரகம் BLOGGER",
+          "title": "சம்பாரண், அகமதாபாத் ஆலை வேலைநிறுத்தம், கேதா சத்தியாகிரகம் blogger",
+          "questions_count": 23,
+          "duration_mins": 23,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%9A%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AE%A3%E0%AF%8D%2C%20%E0%AE%85%E0%AE%95%E0%AE%AE%E0%AE%A4%E0%AE%BE%E0%AE%AA%E0%AE%BE%E0%AE%A4%E0%AF%8D%20%E0%AE%86%E0%AE%B2%E0%AF%88%20%E0%AE%B5%E0%AF%87%E0%AE%B2%E0%AF%88%E0%AE%A8%E0%AE%BF%E0%AE%B1%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AF%8D%2C%20%E0%AE%95%E0%AF%87%E0%AE%A4%E0%AE%BE%20%E0%AE%9A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%95%E0%AE%AE%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "சி.ஆர். திட்டம் (C. RAJAGOPALACHARI FORMULA - 1944) BLOGGER",
+          "title": "சி.ஆர். திட்டம் (C. Rajagopalachari Formula - 1944) blogger",
+          "questions_count": 12,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%9A%E0%AE%BF.%E0%AE%86%E0%AE%B0%E0%AF%8D.%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%20%28C.%20Rajagopalachari%20Formula%20-%201944%29_blogger.json"
+        },
+        {
+          "test_id": "சிட்டகாங் ஆயுதக் கிடங்கு தாக்குதல் (சூர்யா சென் - 1930) BLOGGER",
+          "title": "சிட்டகாங் ஆயுதக் கிடங்கு தாக்குதல் (சூர்யா சென் - 1930) blogger",
+          "questions_count": 15,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%9A%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AE%BE%E0%AE%99%E0%AF%8D%20%E0%AE%86%E0%AE%AF%E0%AF%81%E0%AE%A4%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%BF%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81%20%E0%AE%A4%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D%20%28%E0%AE%9A%E0%AF%82%E0%AE%B0%E0%AF%8D%E0%AE%AF%E0%AE%BE%20%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%20-%201930%29_blogger.json"
+        },
+        {
+          "test_id": "சிப்காட் (SIPCOT) உருவாக்கம் — தொழில் வளாகங்கள் & உட்கட்டமைப்பு வளர்ச்சி (STUDY BLUEPRINT) BLOGGER",
+          "title": "சிப்காட் (SIPCOT) உருவாக்கம் — தொழில் வளாகங்கள் & உட்கட்டமைப்பு வளர்ச்சி (Study Blueprint) blogger",
+          "questions_count": 11,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%9A%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%20%28SIPCOT%29%20%E0%AE%89%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%E2%80%94%20%E0%AE%A4%E0%AF%8A%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%B5%E0%AE%B3%E0%AE%BE%E0%AE%95%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%26%20%E0%AE%89%E0%AE%9F%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%20%E0%AE%B5%E0%AE%B3%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "சிப்பாய் கலகம் (முதல் இந்திய விடுதலைப் போர்) - 1857 BLOGGER",
+          "title": "சிப்பாய் கலகம் (முதல் இந்திய விடுதலைப் போர்) - 1857 blogger",
+          "questions_count": 23,
+          "duration_mins": 23,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%9A%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%AF%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D%20%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%20%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%AA%E0%AF%8D%20%E0%AE%AA%E0%AF%8B%E0%AE%B0%E0%AF%8D%29%20-%201857_blogger.json"
+        },
+        {
+          "test_id": "சுதந்திரத்திற்கு முந்தைய உச்சக்கட்டப் போராட்டங்கள் (1945 – 1947) BLOGGER",
+          "title": "சுதந்திரத்திற்கு முந்தைய உச்சக்கட்டப் போராட்டங்கள் (1945 – 1947) blogger",
+          "questions_count": 20,
+          "duration_mins": 20,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%9A%E0%AF%81%E0%AE%A4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AF%81%20%E0%AE%AE%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%88%E0%AE%AF%20%E0%AE%89%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AA%E0%AF%8D%20%E0%AE%AA%E0%AF%8B%E0%AE%B0%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%281945%20%E2%80%93%201947%29_blogger.json"
+        },
+        {
+          "test_id": "சைமன் குழு வருகை (மும்பை மற்றும் சென்னை எதிர்ப்பு - 1928) BLOGGER",
+          "title": "சைமன் குழு வருகை (மும்பை மற்றும் சென்னை எதிர்ப்பு - 1928) blogger",
+          "questions_count": 19,
+          "duration_mins": 19,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%9A%E0%AF%88%E0%AE%AE%E0%AE%A9%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B4%E0%AF%81%20%E0%AE%B5%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%88%20%28%E0%AE%AE%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%88%20%E0%AE%AE%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88%20%E0%AE%8E%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%8D%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%20-%201928%29_blogger.json"
+        },
+        {
+          "test_id": "தமிழ்நாடு தொழில் வளர்ச்சிக் கழகம் (TIDCO) — பெருந்தொழில் மேம்பாடு (STUDY BLUEPRINT) BLOGGER",
+          "title": "தமிழ்நாடு தொழில் வளர்ச்சிக் கழகம் (TIDCO) — பெருந்தொழில் மேம்பாடு (Study Blueprint) blogger",
+          "questions_count": 12,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81%20%E0%AE%A4%E0%AF%8A%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%B5%E0%AE%B3%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%B4%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28TIDCO%29%20%E2%80%94%20%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%8A%E0%AE%B4%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%AE%E0%AF%87%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%20%28Study%20Blueprint%29_blogger.json"
+        },
+        {
+          "test_id": "தமிழ்நாட்டில் கிலாபத் தினம் கடைபிடிப்பு - ஆய்வுக் குறிப்புகள் BLOGGER",
+          "title": "தமிழ்நாட்டில் கிலாபத் தினம் கடைபிடிப்பு - ஆய்வுக் குறிப்புகள் blogger",
+          "questions_count": 19,
+          "duration_mins": 19,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%AA%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AE%AE%E0%AF%8D%20%E0%AE%95%E0%AE%9F%E0%AF%88%E0%AE%AA%E0%AE%BF%E0%AE%9F%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%20-%20%E0%AE%86%E0%AE%AF%E0%AF%8D%E0%AE%B5%E0%AF%81%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "தாயுமானவர் திட்டம் 2025 - முழுமையான படிப்புக் குறிப்புகள் BLOGGER",
+          "title": "தாயுமானவர் திட்டம் 2025 - முழுமையான படிப்புக் குறிப்புகள் blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%A4%E0%AE%BE%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%A9%E0%AE%B5%E0%AE%B0%E0%AF%8D%20%E0%AE%A4%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D%202025%20-%20%E0%AE%AE%E0%AF%81%E0%AE%B4%E0%AF%81%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%A9%20%E0%AE%AA%E0%AE%9F%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "பர்தோலி சத்தியாகிரகம் (வரிகொடா இயக்கம் - 1928) BLOGGER",
+          "title": "பர்தோலி சத்தியாகிரகம் (வரிகொடா இயக்கம் - 1928) blogger",
+          "questions_count": 10,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%AA%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AF%8B%E0%AE%B2%E0%AE%BF%20%E0%AE%9A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%95%E0%AE%AE%E0%AF%8D%20%28%E0%AE%B5%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%8A%E0%AE%9F%E0%AE%BE%20%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20-%201928%29_blogger.json"
+        },
+        {
+          "test_id": "பிரம்ம சமாஜம் தோற்றம் - ராஜா ராம் மோகன் ராய் BLOGGER",
+          "title": "பிரம்ம சமாஜம் தோற்றம் - ராஜா ராம் மோகன் ராய் blogger",
+          "questions_count": 18,
+          "duration_mins": 18,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D%E0%AE%AE%20%E0%AE%9A%E0%AE%AE%E0%AE%BE%E0%AE%9C%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AF%8B%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%20-%20%E0%AE%B0%E0%AE%BE%E0%AE%9C%E0%AE%BE%20%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AF%8D%20%E0%AE%AE%E0%AF%8B%E0%AE%95%E0%AE%A9%E0%AF%8D%20%E0%AE%B0%E0%AE%BE%E0%AE%AF%E0%AF%8D_blogger.json"
+        },
+        {
+          "test_id": "பிரார்த்தனை சமாஜம் தோற்றம் (ஆத்மராம் பாண்டுரங்) BLOGGER",
+          "title": "பிரார்த்தனை சமாஜம் தோற்றம் (ஆத்மராம் பாண்டுரங்) blogger",
+          "questions_count": 18,
+          "duration_mins": 18,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%A9%E0%AF%88%20%E0%AE%9A%E0%AE%AE%E0%AE%BE%E0%AE%9C%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AF%8B%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D%20%28%E0%AE%86%E0%AE%A4%E0%AF%8D%E0%AE%AE%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AE%BE%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%B0%E0%AE%99%E0%AF%8D%29_blogger.json"
+        },
+        {
+          "test_id": "மத்திய சட்டப்பேரவையில் பகத்சிங், படுகேஷ்வர் தத் குண்டுவீச்சு - 1929 BLOGGER",
+          "title": "மத்திய சட்டப்பேரவையில் பகத்சிங், படுகேஷ்வர் தத் குண்டுவீச்சு - 1929 blogger",
+          "questions_count": 17,
+          "duration_mins": 17,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%AE%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%20%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%AA%E0%AE%95%E0%AE%A4%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%99%E0%AF%8D%2C%20%E0%AE%AA%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%87%E0%AE%B7%E0%AF%8D%E0%AE%B5%E0%AE%B0%E0%AF%8D%20%E0%AE%A4%E0%AE%A4%E0%AF%8D%20%E0%AE%95%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%B5%E0%AF%80%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AF%81%20-%201929_blogger.json"
+        },
+        {
+          "test_id": "ராயல் இந்தியக் கடற்படை மற்றும் விமானப்படைக் கலகம் - 1946 BLOGGER",
+          "title": "ராயல் இந்தியக் கடற்படை மற்றும் விமானப்படைக் கலகம் - 1946 blogger",
+          "questions_count": 15,
+          "duration_mins": 15,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%B0%E0%AE%BE%E0%AE%AF%E0%AE%B2%E0%AF%8D%20%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%88%20%E0%AE%AE%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%B5%E0%AE%BF%E0%AE%AE%E0%AE%BE%E0%AE%A9%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AE%95%E0%AE%AE%E0%AF%8D%20-%201946_blogger.json"
+        },
+        {
+          "test_id": "வகுப்புவாதத் தீர்வு (COMMUNAL AWARD) மற்றும் பூனா ஒப்பந்தம் - 1932 BLOGGER",
+          "title": "வகுப்புவாதத் தீர்வு (Communal Award) மற்றும் பூனா ஒப்பந்தம் - 1932 blogger",
+          "questions_count": 22,
+          "duration_mins": 22,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%B5%E0%AE%95%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%A4%E0%AE%A4%E0%AF%8D%20%E0%AE%A4%E0%AF%80%E0%AE%B0%E0%AF%8D%E0%AE%B5%E0%AF%81%20%28Communal%20Award%29%20%E0%AE%AE%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%AA%E0%AF%82%E0%AE%A9%E0%AE%BE%20%E0%AE%92%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AF%8D%20-%201932_blogger.json"
+        },
+        {
+          "test_id": "வங்கப் பிரிவினை (கர்சன் பிரபு) - 1905 BLOGGER",
+          "title": "வங்கப் பிரிவினை (கர்சன் பிரபு) - 1905 blogger",
+          "questions_count": 22,
+          "duration_mins": 22,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%B5%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AA%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%B5%E0%AE%BF%E0%AE%A9%E0%AF%88%20%28%E0%AE%95%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AE%A9%E0%AF%8D%20%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%AA%E0%AF%81%29%20-%201905_blogger.json"
+        },
+        {
+          "test_id": "வெள்ளையனே வெளியேறு இயக்கம் (1942 ஆகஸ்ட் புரட்சி) BLOGGER",
+          "title": "வெள்ளையனே வெளியேறு இயக்கம் (1942 ஆகஸ்ட் புரட்சி) blogger",
+          "questions_count": 20,
+          "duration_mins": 20,
+          "is_free": true,
+          "file_url": "https://cdn.jsdelivr.net/gh/ssnrajkumar23-gif/tnpsc-tests/pyq/%E0%AE%B5%E0%AF%86%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%A9%E0%AF%87%20%E0%AE%B5%E0%AF%86%E0%AE%B3%E0%AE%BF%E0%AE%AF%E0%AF%87%E0%AE%B1%E0%AF%81%20%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%20%281942%20%E0%AE%86%E0%AE%95%E0%AE%B8%E0%AF%8D%E0%AE%9F%E0%AF%8D%20%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%29_blogger.json"
         }
       ]
     }
